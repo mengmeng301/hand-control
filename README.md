@@ -1,6 +1,6 @@
 # ✋ hand-control - Control your laptop with gestures
 
-[![Download Hand Control](https://img.shields.io/badge/⬇️_Download_Hand_Control-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mengmeng301/hand-control)
+[![Download Hand Control](https://img.shields.io/badge/⬇️_Download_Hand_Control-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mengmeng301/hand-control/releases)
 
 hand-control turns your webcam into a simple controller for your laptop. Use hand gestures to change volume, move with arrow keys, and press the space bar. The app shows your camera view with a hand skeleton drawn on your hand, so you can see exactly what it sees.
 
@@ -26,14 +26,14 @@ Hold thumbs up or thumbs down when you want the volume to keep changing. Release
 
 ## 🪟 Windows 10 / 11 Setup
 
-[![Download Hand Control for Windows](https://img.shields.io/badge/⬇️_Download_for_Windows-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mengmeng301/hand-control)
+[![Download Hand Control for Windows](https://img.shields.io/badge/⬇️_Download_for_Windows-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/mengmeng301/hand-control/releases)
 
-Visit this link to download the application: [https://github.com/mengmeng301/hand-control](https://github.com/mengmeng301/hand-control)
+Visit this link to download the application: [https://github.com/mengmeng301/hand-control/releases](https://github.com/mengmeng301/hand-control/releases)
 
 1. Open the download link above.
 2. Download the Windows# ✋ hand-control - Control your laptop with hand gestures
 
-[![Download Hand Control](https://img.shields.io/badge/⬇️_Download_Hand_Control-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mengmeng301/hand-control)
+[![Download Hand Control](https://img.shields.io/badge/⬇️_Download_Hand_Control-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mengmeng301/hand-control/releases)
 
 hand-control turns your webcam into a simple controller for your laptop. Use hand gestures to change volume, move with arrow keys, and press the space bar. The app shows your camera view with a hand skeleton drawn on your hand, so you can see exactly what it sees.
 
@@ -59,11 +59,11 @@ Hold thumbs up or thumbs down when you want the volume to keep changing, and low
 
 ## 🚀 Getting Started
 
-Visit this link to download the application: [https://github.com/mengmeng301/hand-control](https://github.com/mengmeng301/hand-control)
+Visit this link to download the application: [https://github.com/mengmeng301/hand-control/releases](https://github.com/mengmeng301/hand-control/releases)
 
 That page is the only place you need. It gives you the download for the app. Once the file is on your computer, the numbered steps below take you through unpacking it and opening it for the first time.
 
-[![Download Hand Control](https://img.shields.io/badge/⬇️_Get_Hand_Control-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mengmeng301/hand-control)
+[![Download Hand Control](https://img.shields.io/badge/⬇️_Get_Hand_Control-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mengmeng301/hand-control/releases)
 
 ## 🪟 Windows 10 / 11 Setup
 
